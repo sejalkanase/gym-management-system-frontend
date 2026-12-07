@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gym Management System</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <span class="brand-mark">🏋️</span>
+        <span class="brand-text">Gym<span>Manager</span></span>
+      </div>
+      <nav class="nav" id="nav"><!-- built by app.js --></nav>
+      <div class="sidebar-footer">
+        <button id="reset-btn" class="btn btn-sm btn-ghost">Reset Mock Data</button>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <button id="menu-btn" class="menu-btn" aria-label="Toggle menu">☰</button>
+        <div class="topbar-title">Gym Management Dashboard</div>
+      </header>
+      <main class="view" id="view"><!-- rendered by app.js --></main>
+    </div>
+  </div>
+
+  <div class="modal" id="modal"><!-- modal injected here --></div>
+  <div class="toast-wrap" id="toast-wrap"></div>
+
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
